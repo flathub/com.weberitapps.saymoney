@@ -24,15 +24,15 @@ modules:
       - cp -a . /app/saymoney/
     sources:
       - type: archive
-        url: https://saymoney.s3.eu-central-1.amazonaws.com/flatpak/saymoney-3.1.22-linux-x86_64.tar.gz
-        sha256: 944a9f92406d1416caeea611229e2d0c4c851e56bf3e28b86eb5648ff368ef4e
         strip-components: 0
+        url: https://saymoney.s3.eu-central-1.amazonaws.com/flatpak/saymoney-3.1.23-linux-x86_64.tar.gz
+        sha256: 0934bf2ebf17ad1e1ad9b0fe6c68ca78d6fa1b953879c2bfd6f17d630f062901
         only-arches:
           - x86_64
       - type: archive
-        url: https://saymoney.s3.eu-central-1.amazonaws.com/flatpak/saymoney-3.1.22-linux-aarch64.tar.gz
-        sha256: 63c1c1ce381122d041780f1cc7bb00caf69f03bbcbdd66e1b4995c01a2e3f230
         strip-components: 0
+        url: https://saymoney.s3.eu-central-1.amazonaws.com/flatpak/saymoney-3.1.23-linux-aarch64.tar.gz
+        sha256: 1ec13f56f00b5ebea38304195f1031307d5338878dbda17b9965bf6af81b380f
         only-arches:
           - aarch64
       - type: file
